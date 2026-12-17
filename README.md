@@ -16,7 +16,7 @@ A real-time one-to-one and group chat application built with **Java**, **Spring 
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/sonu-vishwa/Chatify.git](https://github.com/sonu-vishwa/Chatify.git)
+   git clone https://github.com/sonu-vishwa/Chatify.git
    ```
 
 2. Create a MySQL database and update `Chatify/src/main/resources/application.properties` with your database URL, username, and password.
