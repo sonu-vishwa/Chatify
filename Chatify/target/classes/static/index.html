@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring boot Websocket Chat Application</title>
+    <!-- Simple styling to make it look clean -->
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f9; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        #username-page, #chat-page { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 400px; text-align: center; }
+        .hidden { display: none; }
+        #message-area { height: 300px; overflow-y: auto; border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; text-align: left; background: #fafafa; }
+        .message { margin-bottom: 8px; }
+        .message .sender { font-weight: bold; color: #1a73e8; }
+        .system-message { font-style: italic; color: #777; text-align: center; margin: 5px 0; }
+        input { width: 75%; padding: 10px; margin-right: 5px; border: 1px solid #ddd; border-radius: 4px; }
+        button { padding: 10px 15px; border: none; background: #1a73e8; color: white; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #1557b0; }
+    </style>
+    <!-- External libraries for WebSocket handling -->
+    <script src="https://cloudflare.com"></script>
+    <script src="https://cloudflare.com"></script>
+</head>
+<body>
+
+<!-- PAGE 1: Login Screen -->
+<div id="username-page">
+    <h2>Enter Your Name</h2>
+    <input type="text" id="username" placeholder="Type your name here..." autocomplete="off">
+    <button onclick="connect()">Join Chat</button>
+</div>
+
+<!-- PAGE 2: Chat Screen (Hidden at start) -->
+<div id="chat-page" class="hidden">
+    <h2 id="room-title">Chat Room</h2>==
+    <div id="message-area"></div>
+    <div style="display: flex;">
+        <input type="text" id="message" placeholder="Type a message..." autocomplete="off">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.min.js"></script>
+
+<script src="app.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
